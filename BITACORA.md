@@ -40,10 +40,13 @@ Registro de avances, experimentos, errores encontrados y lecciones aprendidas.
 - Error al crear venv → solución: `sudo apt install python3.10-venv`
 
 ### Próximos pasos
-- [ ] Aprender sobre Subscribers (recibir mensajes)
-- [ ] Leer la posición de la tortuga (`/turtle1/pose`)
-- [ ] Crear un nodo que haga algo en respuesta a la posición
-- [ ] Probar servicios ROS2 (Services)
+- [x] Aprender sobre Subscribers (recibir mensajes) → tut02
+- [x] Leer la posición de la tortuga (`/turtle1/pose`) → tut02
+- [x] Crear un nodo que haga algo en respuesta a la posición → tut03
+- [x] Probar servicios ROS2 (Services) → tut04
+- [ ] Probar parámetros en caliente → tut05
+- [ ] Actions (siguiente nivel tras servicios)
+- [ ] Crear un paquete nuevo desde cero
 
 ---
 

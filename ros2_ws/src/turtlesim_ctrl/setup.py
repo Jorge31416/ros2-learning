@@ -24,7 +24,12 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'move_turtle = turtlesim_ctrl.move_turtle:main',
+            'move_turtle      = turtlesim_ctrl.move_turtle:main',
+            'tut01_publisher  = turtlesim_ctrl.tut01_publisher:main',
+            'tut02_subscriber = turtlesim_ctrl.tut02_subscriber:main',
+            'tut03_pub_sub    = turtlesim_ctrl.tut03_pub_sub:main',
+            'tut04_servicios  = turtlesim_ctrl.tut04_servicios:main',
+            'tut05_parametros = turtlesim_ctrl.tut05_parametros:main',
         ],
     },
 )
